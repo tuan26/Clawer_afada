@@ -1,0 +1,168 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (497,588)<div  />
+	[1] (66,41)<div  />
+		[2] (65,41)<div >Shop - 0878755588 />
+		[3] (113,41)<span  />
+			[4] (113,41)<ion-icon aria-label='caret down outline' class='md hydrated' role='img' />
+				[5] (113,41)<div  />
+	[6] (65,116)<a href='/' />
+		[7] (65,116)<div  />
+			[8] (21,116)<ion-icon aria-label='home' class='md hydrated' role='img' />
+				[9] (21,116)<div  />
+			[10] (53,116)<div >Tổng quan />
+	[11] (65,168)<div  />
+		[12] (65,168)<a  />
+			[13] (65,168)<div  />
+				[14] (21,168)<ion-icon aria-label='cart' class='md hydrated' role='img' />
+					[15] (21,168)<div  />
+				[16] (48,168)<div >Tạo đơn />
+	[17] (65,221)<div  />
+		[18] (65,221)<a  />
+			[19] (65,221)<div  />
+				[20] (21,221)<ion-icon aria-label='tablet landscape' class='md hydrated' role='img' />
+					[21] (21,221)<div  />
+				[22] (53,221)<div >Phòng bàn />
+	[23] (65,273)<div  />
+		[24] (65,273)<a  />
+			[25] (65,273)<div  />
+				[26] (21,273)<ion-icon aria-label='document' class='md hydrated' role='img' />
+					[27] (21,273)<div  />
+				[28] (51,273)<div >Đơn hàng />
+	[29] (65,326)<div  />
+		[30] (65,326)<a  />
+			[31] (65,326)<div  />
+				[32] (21,326)<ion-icon aria-label='file tray full' class='md hydrated' role='img' />
+					[33] (21,326)<div  />
+				[34] (51,326)<div >Sản phẩm />
+	[35] (65,378)<div  />
+		[36] (65,378)<a  />
+			[37] (65,378)<div  />
+				[38] (21,378)<ion-icon aria-label='bag' class='md hydrated' role='img' />
+					[39] (21,378)<div  />
+				[40] (54,378)<div >Hàng Order />
+	[41] (65,431)<div  />
+		[42] (65,431)<a  />
+			[43] (65,431)<div  />
+				[44] (21,431)<ion-icon aria-label='cube' class='md hydrated' role='img' />
+					[45] (21,431)<div  />
+				[46] (50,431)<div >Kho hàng />
+	[47] (65,483)<div  />
+		[48] (65,483)<a  />
+			[49] (65,483)<div  />
+				[50] (21,483)<ion-icon aria-label='walk' class='md hydrated' role='img' />
+					[51] (21,483)<div  />
+				[52] (55,483)<div >Khách hàng />
+	[53] (65,536)<div  />
+		[54] (65,536)<a  />
+			[55] (65,536)<div  />
+				[56] (21,536)<ion-icon aria-label='swap vertical' class='md hydrated' role='img' />
+					[57] (21,536)<div  />
+				[58] (46,536)<div >Thu chi />
+	[59] (65,588)<div  />
+		[60] (65,588)<a  />
+			[61] (65,588)<div  />
+				[62] (21,588)<ion-icon aria-label='cash' class='md hydrated' role='img' />
+					[63] (21,588)<div  />
+				[64] (43,588)<div >Sổ nợ />
+	[65] (65,640)<div  />
+		[66] (65,640)<a  />
+			[67] (65,640)<div  />
+				[68] (21,640)<ion-icon aria-label='bar chart' class='md hydrated' role='img' />
+					[69] (21,640)<div  />
+				[70] (48,640)<div >Báo cáo />
+	[71] (65,693)<a href='/setting' />
+		[72] (65,693)<div  />
+			[73] (21,693)<ion-icon aria-label='apps' class='md hydrated' role='img' />
+				[74] (21,693)<div  />
+			[75] (52,693)<div >Xem thêm />
+	Tổng quan
+	[76] (188,111)<div >Hôm nay />
+		Hôm nay
+		[77] (188,115)<div  />
+			[78] (188,115)<div  />
+				[79] (188,115)<div  />
+					[80] (188,115)<span  />
+	[81] (229,111)<div  />
+		[82] (229,111)<ion-icon aria-label='eye off outline' class='md hydrated' role='img' />
+			[83] (229,111)<div  />
+	[84] (932,111)<a href='/report' />
+		[85] (932,111)<div  />
+			[86] (928,111)<span >Báo cáo chi tiết />
+			[87] (965,111)<ion-icon aria-label='chevron forward outline' class='md hydrated' role='img' />
+				[88] (965,111)<div  />
+	Tiền lên đơn
+	0
+	Thực thu từ bán hàng
+	0
+	Doanh thu
+	0
+	Lợi nhuận
+	0
+	Tổng thu
+	0
+	Tổng chi
+	0
+	Xuất kho
+	0
+	Nhập kho
+	0
+	Chờ XN
+	/
+	Đang xử lý
+	0
+	/
+	0
+	Đơn đã giao
+	0
+	Đơn mới
+	0
+	Đơn hủy
+	0
+	Top sản phẩm bán chạy 7 ngày gần nhất
+	Sản phẩm
+	[89] (425,507)<div  />
+		[90] (499,506)<span >Số lượng bán />
+		[91] (535,506)<span  />
+			[92] (535,500)<ion-icon aria-label='chevron up outline' class='md hydrated' role='img' />
+				[93] (535,500)<div  />
+			[94] (535,513)<ion-icon aria-label='chevron down outline' class='md hydrated' role='img' />
+				[95] (535,513)<div  />
+	[96] (658,507)<div  />
+		[97] (722,506)<span >Doanh thu />
+		[98] (754,506)<span  />
+			[99] (754,506)<ion-icon aria-label='arrow down outline' class='md hydrated' role='img' />
+				[100] (754,506)<div  />
+	[101] (868,507)<div  />
+		[102] (928,506)<span >Lợi nhuận />
+		[103] (957,506)<span  />
+			[104] (957,500)<ion-icon aria-label='chevron up outline' class='md hydrated' role='img' />
+				[105] (957,500)<div  />
+			[106] (957,513)<ion-icon aria-label='chevron down outline' class='md hydrated' role='img' />
+				[107] (957,513)<div  />
+	Kho hàng
+	Tổng mã SP:
+	0
+	Tổng mã còn hàng
+	0
+	Tổng mã hết hàng
+	0
+	Giá trị tồn
+	Số lượng hàng
+	Thu chi tháng này
+	Tổng thu
+	0
+	đ
+	Tổng chi
+	0
+	đ
+	Cửa hàng của bạn hết hạn vào ngày
+	30/04/2026
+	!
+	Vui lòng liên hệ hỗ trợ để quá trình sử dụng không bị gián đoạn.
+	Liên hệ hỗ trợ
+	Tạm ẩn
+
+</current_dom>

@@ -1,0 +1,85 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (500,500)<div  />
+	[1] (254,34)<ion-icon aria-label='barcode outline' class='md hydrated' role='img' />
+		[2] (254,34)<div  />
+	[3] (135,34)<input class='input' id='search-product-input' placeholder='Tìm kiếm sản phẩm (F3)' />
+	[4] (302,34)<div  />
+		[5] (287,34)<span >Đơn
+1 />
+		[6] (323,34)<ion-icon aria-label='close circle' class='icon-close md hydrated' role='img' />
+			[7] (323,34)<div  />
+	[8] (352,34)<ion-icon aria-label='add outline' class='md hydrated' role='img' />
+		[9] (352,34)<div  />
+	[10] (863,32)<ion-icon aria-label='settings outline' class='icon-home md hydrated' role='img' />
+		[11] (863,32)<div  />
+	[12] (897,32)<ion-icon aria-label='flash outline' class='icon-home md hydrated' role='img' />
+		[13] (897,32)<div  />
+	[14] (931,34)<ion-icon aria-label='home' class='icon-home md hydrated' role='img' />
+		[15] (931,34)<div  />
+	Đơn hàng của bạn chưa có sản phẩm nào
+	[16] (396,292)<button class='button-add-product cursor-pointer flex items-center font-bold' />
+		[17] (361,292)<ion-icon aria-label='add' class='font-bold text-xl mr-2 md hydrated' role='img' />
+			[18] (361,292)<div  />
+		[19] (403,292)<span >Thêm sản phẩm />
+	[20] (384,366)<div  />
+		[21] (321,366)<ion-icon aria-label='chevron down outline' class='md hydrated' role='img' />
+			[22] (321,366)<div  />
+		[23] (381,366)<span >Thu gọn danh sách đơn hàng />
+		[24] (444,366)<span >F2 />
+	[25] (25,406)<span  />
+		[26] (25,405)<ion-icon aria-label='ellipsis vertical' class='md hydrated' role='img' />
+			[27] (25,405)<div  />
+	[28] (57,406)<div >Tất cả />
+	1
+	/
+	0
+	[29] (831,94)<div >Bán tại quầy />
+	[30] (903,94)<div >Giao sau />
+	[31] (967,94)<div >Đặt hàng />
+	Thời gian
+	[32] (933,149)<div  />
+		[33] (928,149)<input placeholder='Chọn thời gian' />
+	[34] (882,200)<input placeholder='Tên/SĐT khách hàng (F4)' />
+	[35] (979,200)<button  />
+		[36] (979,200)<ion-icon aria-label='add outline' class='add-icon md hydrated' role='img' />
+			[37] (979,200)<div  />
+	[38] (896,251)<div  />
+		[39] (897,251)<div  />
+			[40] (812,251)<span  />
+				[41] (812,251)<ion-icon aria-label='location outline' class='md hydrated' role='img' />
+					[42] (812,251)<div  />
+			[43] (854,251)<span >Địa chỉ giao hàng />
+	Bảng giá
+	[44] (951,297)<div  />
+		[45] (951,297)<div  />
+			[46] (951,297)<span >Giá lẻ />
+	Tổng
+	0
+	sản phẩm
+	0
+	Phí vận chuyển
+	[47] (951,386)<div  />
+		[48] (951,386)<div >0 />
+	Chiết khấu
+	[49] (951,424)<div >-
+0 />
+	Tổng cộng
+	0
+	[50] (876,507)<textarea class='note' placeholder='Ghi chú đơn hàng' />
+	[51] (971,507)<div  />
+		[52] (971,507)<input  />
+	[53] (896,964)<button class='checkout font-bold' id='btn-checkout' />
+		[54] (896,964)<div >Đặt đơn và giao sau (F9) />
+	[55] (957,34)<a class='chat-notification' />
+		[56] (957,34)<div  />
+			[57] (957,34)<ion-icon aria-label='chatbubble ellipses outline' class='md hydrated' role='img' />
+				[58] (957,34)<div  />
+	[59] (980,34)<div  />
+		[60] (980,34)<ion-icon aria-label='notifications outline' class='md hydrated' role='img' />
+			[61] (980,34)<div  />
+AFaDa - Quản lý bán hàng 4.0
+
+</current_dom>

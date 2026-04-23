@@ -1,0 +1,25 @@
+[0] (500,184)<div  />
+	[1] (44,44)<div  />
+		[2] (21,44)<span  />
+			[3] (21,41)<ion-icon aria-label='layers outline' class='md hydrated' role='img' />
+				[4] (21,41)<div  />
+		[5] (50,44)<span >Phòng bàn />
+	[6] (931,34)<ion-icon aria-label='home' class='icon-home md hydrated' role='img' />
+		[7] (931,34)<div  />
+	[8] (32,100)<button class='ant-btn css-uq6zk8 ant-btn-primary' />
+		[9] (32,100)<span >Tất cả />
+	[10] (86,100)<button class='ant-btn css-uq6zk8 ant-btn-default' />
+		[11] (86,100)<span >Khu vực 1 />
+	[12] (943,100)<a href='/setting/desk' />
+		[13] (943,100)<button class='ant-btn css-uq6zk8 ant-btn-link' />
+			[14] (943,100)<span >Cài đặt phòng bàn />
+	[15] (63,242)<div  />
+		[16] (63,242)<div >Khu vực 1-Bàn 1 />
+	[17] (957,34)<a class='chat-notification' />
+		[18] (957,34)<div  />
+			[19] (957,34)<ion-icon aria-label='chatbubble ellipses outline' class='md hydrated' role='img' />
+				[20] (957,34)<div  />
+	[21] (980,34)<div  />
+		[22] (980,34)<ion-icon aria-label='notifications outline' class='md hydrated' role='img' />
+			[23] (980,34)<div  />
+AFaDa - Quản lý bán hàng 4.0

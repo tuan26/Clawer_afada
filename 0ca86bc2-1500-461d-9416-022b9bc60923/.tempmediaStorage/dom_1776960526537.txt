@@ -1,0 +1,334 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (497,516)<div  />
+	[1] (66,41)<div  />
+		[2] (65,41)<div >Shop - 0878755588 />
+		[3] (113,41)<span  />
+			[4] (113,41)<ion-icon aria-label='caret down outline' class='md hydrated' role='img' />
+				[5] (113,41)<div  />
+	[6] (65,116)<a href='/' />
+		[7] (65,116)<div  />
+			[8] (21,116)<ion-icon aria-label='home' class='md hydrated' role='img' />
+				[9] (21,116)<div  />
+			[10] (53,116)<div >Tổng quan />
+	[11] (65,168)<div  />
+		[12] (65,168)<a  />
+			[13] (65,168)<div  />
+				[14] (21,168)<ion-icon aria-label='cart' class='md hydrated' role='img' />
+					[15] (21,168)<div  />
+				[16] (48,168)<div >Tạo đơn />
+	[17] (65,221)<div  />
+		[18] (65,221)<a  />
+			[19] (65,221)<div  />
+				[20] (21,221)<ion-icon aria-label='tablet landscape' class='md hydrated' role='img' />
+					[21] (21,221)<div  />
+				[22] (53,221)<div >Phòng bàn />
+	[23] (65,273)<div  />
+		[24] (65,273)<a  />
+			[25] (65,273)<div  />
+				[26] (21,273)<ion-icon aria-label='document' class='md hydrated' role='img' />
+					[27] (21,273)<div  />
+				[28] (51,273)<div >Đơn hàng />
+	[29] (65,326)<div  />
+		[30] (65,326)<a  />
+			[31] (65,326)<div  />
+				[32] (21,326)<ion-icon aria-label='file tray full' class='md hydrated' role='img' />
+					[33] (21,326)<div  />
+				[34] (51,326)<div >Sản phẩm />
+	[35] (65,378)<div  />
+		[36] (65,378)<a  />
+			[37] (65,378)<div  />
+				[38] (21,378)<ion-icon aria-label='bag' class='md hydrated' role='img' />
+					[39] (21,378)<div  />
+				[40] (54,378)<div >Hàng Order />
+	[41] (65,431)<div  />
+		[42] (65,431)<a  />
+			[43] (65,431)<div  />
+				[44] (21,431)<ion-icon aria-label='cube' class='md hydrated' role='img' />
+					[45] (21,431)<div  />
+				[46] (50,431)<div >Kho hàng />
+	[47] (65,483)<div  />
+		[48] (65,483)<a  />
+			[49] (65,483)<div  />
+				[50] (21,483)<ion-icon aria-label='walk' class='md hydrated' role='img' />
+					[51] (21,483)<div  />
+				[52] (55,483)<div >Khách hàng />
+	[53] (65,536)<div  />
+		[54] (65,536)<a  />
+			[55] (65,536)<div  />
+				[56] (21,536)<ion-icon aria-label='swap vertical' class='md hydrated' role='img' />
+					[57] (21,536)<div  />
+				[58] (46,536)<div >Thu chi />
+	[59] (65,588)<div  />
+		[60] (65,588)<a  />
+			[61] (65,588)<div  />
+				[62] (21,588)<ion-icon aria-label='cash' class='md hydrated' role='img' />
+					[63] (21,588)<div  />
+				[64] (43,588)<div >Sổ nợ />
+	[65] (65,640)<div  />
+		[66] (65,640)<a  />
+			[67] (65,640)<div  />
+				[68] (21,640)<ion-icon aria-label='bar chart' class='md hydrated' role='img' />
+					[69] (21,640)<div  />
+				[70] (48,640)<div >Báo cáo />
+	[71] (65,693)<a href='/setting' />
+		[72] (65,693)<div  />
+			[73] (21,693)<ion-icon aria-label='apps' class='md hydrated' role='img' />
+				[74] (21,693)<div  />
+			[75] (52,693)<div >Xem thêm />
+	Xem thêm
+	[76] (880,33)<button class='ant-btn css-uq6zk8 ant-btn-default' />
+		[77] (880,33)<span >Thiết lập menu bên trái />
+	Quản lý tiền
+	[78] (209,210)<div  />
+		[79] (209,200)<div  />
+			[80] (209,197)<ion-icon aria-label='swap vertical' class='md hydrated' role='img' />
+				[81] (209,197)<div  />
+		[82] (209,226)<div >Thu chi />
+	[83] (270,210)<div  />
+		[84] (270,200)<div  />
+			[85] (270,197)<ion-icon aria-label='diamond outline' class='md hydrated' role='img' />
+				[86] (270,197)<div  />
+		[87] (270,226)<div >Ngân hàng />
+	[88] (331,210)<div  />
+		[89] (331,200)<div  />
+			[90] (331,197)<ion-icon aria-label='logo usd' class='md hydrated' role='img' />
+				[91] (331,197)<div  />
+		[92] (331,226)<div >Quỹ tiền />
+	[93] (392,210)<div  />
+		[94] (392,200)<div  />
+			[95] (392,197)<ion-icon aria-label='cash' class='md hydrated' role='img' />
+				[96] (392,197)<div  />
+		[97] (392,226)<div >Sổ nợ />
+	Quản lý bán hàng
+	[98] (471,210)<div  />
+		[99] (471,200)<div  />
+			[100] (471,197)<ion-icon aria-label='cart' class='md hydrated' role='img' />
+				[101] (471,197)<div  />
+		[102] (471,226)<div >Tạo đơn />
+	[103] (532,210)<div  />
+		[104] (532,200)<div  />
+			[105] (532,197)<ion-icon aria-label='document' class='md hydrated' role='img' />
+				[106] (532,197)<div  />
+		[107] (532,226)<div >Đơn hàng />
+	[108] (593,210)<div  />
+		[109] (593,200)<div  />
+			[110] (593,197)<ion-icon aria-label='tablet landscape' class='md hydrated' role='img' />
+				[111] (593,197)<div  />
+		[112] (593,226)<div >Phòng bàn />
+	[113] (654,210)<div  />
+		[114] (654,200)<div  />
+			[115] (654,197)<ion-icon aria-label='construct' class='md hydrated' role='img' />
+				[116] (654,197)<div  />
+		[117] (654,226)<div >Sửa chữa />
+	[118] (471,294)<div  />
+		[119] (471,284)<div  />
+			[120] (471,281)<ion-icon aria-label='bag handle' class='md hydrated' role='img' />
+				[121] (471,281)<div  />
+		[122] (471,310)<div >Cho thuê />
+	[123] (532,294)<div  />
+		[124] (532,284)<div  />
+			[125] (532,281)<ion-icon aria-label='bag' class='md hydrated' role='img' />
+				[126] (532,281)<div  />
+		[127] (532,310)<div >Hàng Order />
+	[128] (593,294)<div  />
+		[129] (593,284)<div  />
+			[130] (593,281)<ion-icon aria-label='train' class='md hydrated' role='img' />
+				[131] (593,281)<div  />
+		[132] (593,310)<div >Vận chuyển />
+	[133] (654,294)<div  />
+		[134] (654,284)<div  />
+			[135] (654,281)<ion-icon aria-label='gift' class='md hydrated' role='img' />
+				[136] (654,281)<div  />
+		[137] (654,310)<div >Khuyến mãi />
+	[138] (471,378)<div  />
+		[139] (471,367)<div  />
+			[140] (471,365)<ion-icon aria-label='return up back' class='md hydrated' role='img' />
+				[141] (471,365)<div  />
+		[142] (471,394)<div >Trả hàng />
+	[143] (532,378)<div  />
+		[144] (532,367)<div  />
+			[145] (532,365)<ion-icon aria-label='wallet' class='md hydrated' role='img' />
+				[146] (532,365)<div  />
+		[147] (532,394)<div >Quản lý phụ phí />
+	Kiểm soát hàng hóa
+	[148] (733,210)<div  />
+		[149] (733,200)<div  />
+			[150] (733,197)<ion-icon aria-label='file tray full' class='md hydrated' role='img' />
+				[151] (733,197)<div  />
+		[152] (733,226)<div >Sản phẩm />
+	[153] (794,210)<div  />
+		[154] (794,200)<div  />
+			[155] (794,197)<ion-icon aria-label='cube' class='md hydrated' role='img' />
+				[156] (794,197)<div  />
+		[157] (794,226)<div >Kho hàng />
+	[158] (855,210)<div  />
+		[159] (855,200)<div  />
+			[160] (855,197)<ion-icon aria-label='pricetag' class='md hydrated' role='img' />
+				[161] (855,197)<div  />
+		[162] (855,226)<div >Nguyên liệu />
+	[163] (916,210)<div  />
+		[164] (916,200)<div  />
+			[165] (916,197)<ion-icon aria-label='pricetags' class='md hydrated' role='img' />
+				[166] (916,197)<div  />
+		[167] (916,226)<div >Bán kèm />
+	[168] (733,294)<div  />
+		[169] (733,284)<div  />
+			[170] (733,281)<ion-icon aria-label='swap horizontal outline' class='md hydrated' role='img' />
+				[171] (733,281)<div  />
+		[172] (733,310)<div >Thu hồi />
+	[173] (794,294)<div  />
+		[174] (794,284)<div  />
+			[175] (794,281)<ion-icon aria-label='book' class='md hydrated' role='img' />
+				[176] (794,281)<div  />
+		[177] (794,310)<div >Nợ Hàng />
+	[178] (855,294)<div  />
+		[179] (855,284)<div  />
+			[180] (855,281)<ion-icon aria-label='code working outline' class='md hydrated' role='img' />
+				[181] (855,281)<div  />
+		[182] (855,310)<div >Hàng chứa hàng />
+	Quản lý cửa hàng
+	[183] (209,561)<div  />
+		[184] (209,551)<div  />
+			[185] (209,548)<ion-icon aria-label='bar chart' class='md hydrated' role='img' />
+				[186] (209,548)<div  />
+		[187] (209,578)<div >Báo cáo />
+	[188] (270,561)<div  />
+		[189] (270,551)<div  />
+			[190] (270,548)<ion-icon aria-label='walk' class='md hydrated' role='img' />
+				[191] (270,548)<div  />
+		[192] (270,578)<div >Khách hàng />
+	[193] (331,561)<div  />
+		[194] (331,551)<div  />
+			[195] (331,548)<ion-icon aria-label='people' class='md hydrated' role='img' />
+				[196] (331,548)<div  />
+		[197] (331,578)<div >Nhân viên />
+	[198] (392,561)<div  />
+		[199] (392,551)<div  />
+			[200] (392,548)<ion-icon aria-label='finger print' class='md hydrated' role='img' />
+				[201] (392,548)<div  />
+		[202] (392,578)<div >Chấm công />
+	[203] (209,645)<div  />
+		[204] (209,635)<div  />
+			[205] (209,632)<ion-icon aria-label='alarm outline' class='md hydrated' role='img' />
+				[206] (209,632)<div  />
+		[207] (209,662)<div >Quản lý ca />
+	[208] (270,645)<div  />
+		[209] (270,635)<div  />
+			[210] (270,632)<ion-icon aria-label='person circle outline' class='md hydrated' role='img' />
+				[211] (270,632)<div  />
+		[212] (270,662)<div >Nhà cung cấp />
+	Thuế
+	[213] (471,561)<div  />
+		[214] (471,551)<div  />
+			[215] (471,548)<ion-icon aria-label='receipt outline' class='md hydrated' role='img' />
+				[216] (471,548)<div  />
+		[217] (471,578)<div >Hóa đơn điện tử />
+	[218] (532,561)<div  />
+		[219] (532,543)<div  />
+			[220] (532,540)<ion-icon aria-label='download outline' class='md hydrated' role='img' />
+				[221] (532,540)<div  />
+		[222] (532,578)<div >Hóa đơn đầu vào />
+	[223] (593,561)<div  />
+		[224] (593,551)<div  />
+			[225] (593,548)<ion-icon aria-label='logo usd' class='md hydrated' role='img' />
+				[226] (593,548)<div  />
+		[227] (593,578)<div >Quản lý thuế />
+	[228] (654,561)<div  />
+		[229] (654,551)<div  />
+			[230] (654,548)<ion-icon aria-label='calculator outline' class='md hydrated' role='img' />
+				[231] (654,548)<div  />
+		[232] (654,578)<div >Thuế & Kế toán />
+	Cửa hàng online
+	[233] (733,561)<div  />
+		[234] (733,551)<div  />
+			[235] (733,548)<ion-icon aria-label='globe outline' class='md hydrated' role='img' />
+				[236] (733,548)<div  />
+		[237] (733,578)<div >Website />
+	[238] (794,561)<div  />
+		[239] (794,551)<div  />
+			[240] (794,548)<ion-icon aria-label='chatbubble ellipses outline' class='md hydrated' role='img' />
+				[241] (794,548)<div  />
+		[242] (794,578)<div >Tin nhắn />
+	[243] (855,561)<div  />
+		[244] (855,551)<div  />
+			[245] (855,548)<ion-icon aria-label='id card outline' class='md hydrated' role='img' />
+				[246] (855,548)<div  />
+		[247] (855,578)<div >Đăng bài />
+	Công cụ
+	[248] (340,829)<div  />
+		[249] (340,819)<div  />
+			[250] (340,816)<ion-icon aria-label='ear outline' class='md hydrated' role='img' />
+				[251] (340,816)<div  />
+		[252] (340,845)<div >Nhắc khách />
+	[253] (401,829)<div  />
+		[254] (401,819)<div  />
+			[255] (401,816)<ion-icon aria-label='cog outline' class='md hydrated' role='img' />
+				[256] (401,816)<div  />
+		[257] (401,845)<div >Lịch sử thao tác />
+	[258] (462,829)<div  />
+		[259] (462,819)<div  />
+			[260] (462,816)<ion-icon aria-label='time outline' class='md hydrated' role='img' />
+				[261] (462,816)<div  />
+		[262] (462,845)<div >Lịch sử c.khoản />
+	[263] (523,829)<div  />
+		[264] (523,819)<div  />
+			[265] (523,816)<ion-icon aria-label='qr code outline' class='md hydrated' role='img' />
+				[266] (523,816)<div  />
+		[267] (523,845)<div >Màn hình QR />
+	[268] (340,913)<div >Lịch sử gọi />
+		[269] (340,903)<div  />
+			[270] (340,900)<ion-icon aria-label='call outline' class='md hydrated' role='img' />
+				[271] (340,900)<div  />
+		Lịch sử gọi
+	[272] (401,913)<div >Lịch thuê />
+		[273] (401,903)<div  />
+			[274] (401,900)<ion-icon aria-label='calendar outline' class='md hydrated' role='img' />
+				[275] (401,900)<div  />
+		Lịch thuê
+	Cài đặt
+	[276] (602,829)<div  />
+		[277] (602,811)<div  />
+			[278] (602,808)<ion-icon aria-label='home outline' class='md hydrated' role='img' />
+				[279] (602,808)<div  />
+		[280] (602,845)<div >Thông tin cửa hàng />
+	[281] (663,829)<div  />
+		[282] (663,819)<div  />
+			[283] (663,816)<ion-icon aria-label='newspaper outline' class='md hydrated' role='img' />
+				[284] (663,816)<div  />
+		[285] (663,845)<div >Cài đặt hóa đơn />
+	[286] (724,829)<div  />
+		[287] (724,811)<div  />
+			[288] (724,808)<ion-icon aria-label='barcode outline' class='md hydrated' role='img' />
+				[289] (724,808)<div  />
+		[290] (724,845)<div >Cài đặt tem mã vạch />
+	[291] (785,829)<div  />
+		[292] (785,819)<div  />
+			[293] (785,816)<ion-icon aria-label='bicycle outline' class='md hydrated' role='img' />
+				[294] (785,816)<div  />
+		[295] (785,845)<div >Phí vận chuyển />
+	[296] (602,913)<div >Tích điểm />
+		[297] (602,903)<div  />
+			[298] (602,900)<ion-icon aria-label='card outline' class='md hydrated' role='img' />
+				[299] (602,900)<div  />
+		Tích điểm
+	[300] (663,913)<div >Chế độ xem />
+		[301] (663,903)<div  />
+			[302] (663,900)<ion-icon aria-label='eye outline' class='md hydrated' role='img' />
+				[303] (663,900)<div  />
+		Chế độ xem
+	[304] (724,913)<div >Xóa dữ liệu />
+		[305] (724,903)<div  />
+			[306] (724,900)<ion-icon aria-label='trash outline' class='md hydrated' role='img' />
+				[307] (724,900)<div  />
+		Xóa dữ liệu
+	Cửa hàng của bạn hết hạn vào ngày
+	30/04/2026
+	!
+	Vui lòng liên hệ hỗ trợ để quá trình sử dụng không bị gián đoạn.
+	Liên hệ hỗ trợ
+	Tạm ẩn
+
+</current_dom>
